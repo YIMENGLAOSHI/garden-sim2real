@@ -20,6 +20,28 @@
 
 > 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
+## 目录说明
+
+| 目录 | 用途 |
+|---|---|
+| `tools/` | `gap_metrics.py`（bias / RMSE / nRMSE / 最大差距）与夹具 `_pairs.csv` |
+| `docs/` | 立项说明书、数据纪律、复用矩阵等治理文档 |
+| `templates/` | 预注册模板、阶段门评审表 |
+| `ledger/` | 追加式台账：每条判定的五态结论与原始文件哈希，只追加不改写 |
+| `patents/` | 专利判定说明（不立/模板/草案） |
+
+## 复现命令
+
+```bash
+# 自测（与 CI 一致）
+python3 tools/selftest.py
+
+# 对条件配对 CSV（列 condition,sim,real）算差距
+python3 tools/gap_metrics.py --pairs tools/_pairs.csv
+```
+
+未在本机验证：无。
+
 ## 🔗 关联项目
 
 | 项目 | 关系 |
