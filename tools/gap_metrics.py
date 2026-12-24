@@ -42,8 +42,13 @@ def main():
     m = gap_metrics(pairs)
     m["pairs_file"] = a.pairs
     if a.threshold is not None:
-        m["verdict"] = "通过" if m["rmse"] <= a.threshold else "未通过"
+        # 零方差保护（2026-12-25 实验1 教训）：real 恒定时 RMSE 只反映流行率，
+        # 判据会被平凡正确骗过（7/30 误判仍报"通过"）。此时一律拒绝出 verdict。
         m["threshold"] = a.threshold
+        if m["nrmse"] is None:
+            m["verdict"] = "无效（real 零方差，判据不可用）"
+        else:
+            m["verdict"] = "通过" if m["rmse"] <= a.threshold else "未通过"
     print(json.dumps(m, ensure_ascii=False, indent=1))
 
 
