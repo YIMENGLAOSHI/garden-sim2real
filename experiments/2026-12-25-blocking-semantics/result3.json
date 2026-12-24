@@ -1,0 +1,66 @@
+{
+ "any": {
+  "n": 30,
+  "bias": 0.033333333,
+  "rmse": 0.707106781,
+  "nrmse": 0.707107,
+  "max_abs_gap": 1,
+  "verdict": "未通过",
+  "null_rmse": 0.516398,
+  "gain_ratio": 1.3693,
+  "gain_ok": false,
+  "perm_q95": 0.707107,
+  "beats_permutation": false,
+  "blocked_nodes": [
+   "G1",
+   "G2",
+   "G3",
+   "G4",
+   "H10",
+   "H2",
+   "N2"
+  ]
+ },
+ "all": {
+  "n": 30,
+  "bias": 0.1,
+  "rmse": 0.658280589,
+  "nrmse": 0.658281,
+  "max_abs_gap": 1,
+  "verdict": "未通过",
+  "null_rmse": 0.516398,
+  "gain_ratio": 1.2748,
+  "gain_ok": false,
+  "perm_q95": 0.658281,
+  "beats_permutation": false,
+  "blocked_nodes": [
+   "G1",
+   "G2",
+   "G3",
+   "G4",
+   "N2"
+  ]
+ },
+ "majority": {
+  "n": 30,
+  "bias": 0.066666667,
+  "rmse": 0.683130051,
+  "nrmse": 0.68313,
+  "max_abs_gap": 1,
+  "verdict": "未通过",
+  "null_rmse": 0.516398,
+  "gain_ratio": 1.3229,
+  "gain_ok": false,
+  "perm_q95": 0.68313,
+  "beats_permutation": false,
+  "blocked_nodes": [
+   "G1",
+   "G2",
+   "G3",
+   "G4",
+   "H2",
+   "N2"
+  ]
+ },
+ "_conclusion_rule": "三变体全部不达标 → 阻塞传播对实际推进无预测力，瓶颈名单不得用于排期"
+}
