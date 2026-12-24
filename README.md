@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 30 次提交 · **千界花园 K3 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-sim2real/commits/main) · **千界花园 K3 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 数字孪生/AI 势函数的 sim-real 差距必须在**留出的、未参与标定的条件**上单独量化；只报告标定点差距等于没有量化。
 
@@ -46,7 +46,7 @@ python3 tools/gap_metrics.py --pairs tools/_pairs.csv
 
 | 项目 | 关系 |
 |---|---|
-| [garden-gatekeeper](https://github.com/yimeng2026/garden-gatekeeper) | 适用域维度深化 |
-| [garden-opt-baseline](https://github.com/yimeng2026/garden-opt-baseline) | 预算对齐上游 |
+| [garden-gatekeeper](https://github.com/YIMENGLAOSHI/garden-gatekeeper) | 适用域维度深化 |
+| [garden-opt-baseline](https://github.com/YIMENGLAOSHI/garden-opt-baseline) | 预算对齐上游 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
