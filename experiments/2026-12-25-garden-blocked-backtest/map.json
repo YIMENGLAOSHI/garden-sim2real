@@ -1,0 +1,78 @@
+{
+ "snapshot_date": "2026-12-11T00:00:00Z",
+ "mapped": {
+  "G0": "garden-stage-gate",
+  "G1": "garden-enclosure",
+  "G2": "garden-vo2",
+  "G3": "garden-memristor",
+  "G4": "garden-nv-char",
+  "H1": "garden-entropy-protocol",
+  "H2": "garden-benchmark",
+  "H9": "garden-null-registry",
+  "H10": "garden-gatekeeper",
+  "H11": "garden-archive-decision",
+  "I1": "garden-matfalsify",
+  "I2": "garden-claimcheck",
+  "I3": "garden-qsafe-edge",
+  "I6": "garden-sindy-null",
+  "J1": "garden-medfalsify",
+  "J2": "garden-forecast-null",
+  "J3": "garden-leakcheck",
+  "J4": "garden-baserate",
+  "J5": "garden-fcf",
+  "K1": "garden-opt-baseline",
+  "K2": "garden-contamination",
+  "K3": "garden-sim2real",
+  "K4": "garden-meta-audit",
+  "M1": "garden-pipeline",
+  "M2": "garden-cases",
+  "M3": "garden-xai-falsify",
+  "N1": "garden-feasibility",
+  "N2": "garden-opendata-test",
+  "N3": "garden-audit-live",
+  "P3": "garden-demo"
+ },
+ "excluded": [
+  {
+   "node": "P1",
+   "name": "crosswalk",
+   "reason": "多义",
+   "candidates": [
+    "garden-crosswalk",
+    "petro-crosswalk"
+   ]
+  },
+  {
+   "node": "P2",
+   "name": "templates",
+   "reason": "多义",
+   "candidates": [
+    "garden-templates",
+    "petro-templates"
+   ]
+  },
+  {
+   "node": "OPS",
+   "name": "registry",
+   "reason": "多义",
+   "candidates": [
+    "garden-null-registry",
+    "garden-registry",
+    "petro-registry"
+   ]
+  },
+  {
+   "node": "EXT-SYLVA",
+   "name": "TOE-SYLVA(外部)",
+   "reason": "无命中",
+   "candidates": []
+  },
+  {
+   "node": "EXT-SW",
+   "name": "seiberg-witten(外部)",
+   "reason": "无命中",
+   "candidates": []
+  }
+ ],
+ "rule": "旧图 name 子串匹配真实仓名，仅保留唯一命中"
+}

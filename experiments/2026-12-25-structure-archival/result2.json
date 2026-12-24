@@ -1,0 +1,42 @@
+{
+ "prereg_commit": "f5f418c",
+ "n_nodes": 134,
+ "n_archived": 14,
+ "n_zero_indegree": 3,
+ "model": {
+  "n": 134,
+  "bias": -0.082089552,
+  "rmse": 0.356182077,
+  "nrmse": 0.356182,
+  "max_abs_gap": 1
+ },
+ "null_model": {
+  "n": 134,
+  "bias": -0.104477612,
+  "rmse": 0.323229968,
+  "nrmse": 0.32323,
+  "max_abs_gap": 1
+ },
+ "gate_ratio": 1.101946,
+ "perm_q95": 0.356182077,
+ "perm_trials": 200,
+ "verdict_gain": false,
+ "verdict_permutation": false,
+ "hits_zero_in_and_archived": [],
+ "archived_but_referenced": [
+  "FLORA",
+  "PFE",
+  "frontier-breakthrough",
+  "garden-ecosystem",
+  "garden-evidence-chain",
+  "garden-self-audit",
+  "garden-widgets",
+  "node-chwirut-holdout",
+  "node-fatigue-surrogate",
+  "observer-method-gardener",
+  "sylva-cnf-theory",
+  "sylva-papers",
+  "sylva-proven-corpus",
+  "toe-verification"
+ ]
+}
