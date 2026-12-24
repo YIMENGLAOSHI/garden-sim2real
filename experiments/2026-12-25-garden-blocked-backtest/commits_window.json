@@ -1,0 +1,247 @@
+{
+ "since": "2026-12-11T00:00:00Z",
+ "until": "2026-12-25T23:59:59Z",
+ "owner": "YIMENGLAOSHI",
+ "counts": {
+  "garden-stage-gate": {
+   "node": "G0",
+   "window_total": 9,
+   "window_ci": 3,
+   "window_substantive": 6,
+   "before_snapshot": 29,
+   "sha_probe": "13c6f9a23b9ce95eeddd1293c4667149d863709a"
+  },
+  "garden-enclosure": {
+   "node": "G1",
+   "window_total": 9,
+   "window_ci": 3,
+   "window_substantive": 6,
+   "before_snapshot": 28,
+   "sha_probe": "a7bb9bafbf22359a8afeccf5915b04433ba53cc1"
+  },
+  "garden-vo2": {
+   "node": "G2",
+   "window_total": 10,
+   "window_ci": 3,
+   "window_substantive": 7,
+   "before_snapshot": 26,
+   "sha_probe": "ebb0ce96fa581aa3fcebcd8914268f9a323d9a24"
+  },
+  "garden-memristor": {
+   "node": "G3",
+   "window_total": 10,
+   "window_ci": 3,
+   "window_substantive": 7,
+   "before_snapshot": 18,
+   "sha_probe": "2879368bcc8a17a898b6654b200a00c6df253be6"
+  },
+  "garden-nv-char": {
+   "node": "G4",
+   "window_total": 10,
+   "window_ci": 3,
+   "window_substantive": 7,
+   "before_snapshot": 17,
+   "sha_probe": "945f5958deced5834a7aa43a844db420002143a8"
+  },
+  "garden-entropy-protocol": {
+   "node": "H1",
+   "window_total": 9,
+   "window_ci": 3,
+   "window_substantive": 6,
+   "before_snapshot": 22,
+   "sha_probe": "50864da833a10c7cfdf6a175e185c224bc5135a3"
+  },
+  "garden-gatekeeper": {
+   "node": "H10",
+   "window_total": 9,
+   "window_ci": 3,
+   "window_substantive": 6,
+   "before_snapshot": 35,
+   "sha_probe": "06ee71325012fae90ec9ba447cec98a89e97ee51"
+  },
+  "garden-archive-decision": {
+   "node": "H11",
+   "window_total": 10,
+   "window_ci": 3,
+   "window_substantive": 7,
+   "before_snapshot": 13,
+   "sha_probe": "299c574078261d6f4c7b933166f9617d3db22ef1"
+  },
+  "garden-benchmark": {
+   "node": "H2",
+   "window_total": 10,
+   "window_ci": 3,
+   "window_substantive": 7,
+   "before_snapshot": 20,
+   "sha_probe": "a493358611d01e0717240d9210bfb64b759c78e5"
+  },
+  "garden-null-registry": {
+   "node": "H9",
+   "window_total": 31,
+   "window_ci": 3,
+   "window_substantive": 28,
+   "before_snapshot": 20,
+   "sha_probe": "e48e8aca87df2f37baa22c05038408ea40bb8000"
+  },
+  "garden-matfalsify": {
+   "node": "I1",
+   "window_total": 9,
+   "window_ci": 4,
+   "window_substantive": 5,
+   "before_snapshot": 16,
+   "sha_probe": "90995943f137592e3818c6412c810d3f56ba587d"
+  },
+  "garden-claimcheck": {
+   "node": "I2",
+   "window_total": 11,
+   "window_ci": 4,
+   "window_substantive": 7,
+   "before_snapshot": 20,
+   "sha_probe": "90f58bd5192af8c701dca67e63dc1fa5e011a45a"
+  },
+  "garden-qsafe-edge": {
+   "node": "I3",
+   "window_total": 10,
+   "window_ci": 3,
+   "window_substantive": 7,
+   "before_snapshot": 15,
+   "sha_probe": "110b62d948cfb0094a1c882270b6b1ae9f790cf0"
+  },
+  "garden-sindy-null": {
+   "node": "I6",
+   "window_total": 9,
+   "window_ci": 4,
+   "window_substantive": 5,
+   "before_snapshot": 15,
+   "sha_probe": "c435634b8b54e6ab96aabdc95ce53c27b772f326"
+  },
+  "garden-medfalsify": {
+   "node": "J1",
+   "window_total": 9,
+   "window_ci": 4,
+   "window_substantive": 5,
+   "before_snapshot": 46,
+   "sha_probe": "19eab7372c4252b49b887e30dc083fc5deb8e646"
+  },
+  "garden-forecast-null": {
+   "node": "J2",
+   "window_total": 10,
+   "window_ci": 4,
+   "window_substantive": 6,
+   "before_snapshot": 43,
+   "sha_probe": "a7ac02466cf254961ffbd66de828fc19375d297d"
+  },
+  "garden-leakcheck": {
+   "node": "J3",
+   "window_total": 9,
+   "window_ci": 4,
+   "window_substantive": 5,
+   "before_snapshot": 45,
+   "sha_probe": "af36a28e37fa427c81765eb4150f6a49af6faf20"
+  },
+  "garden-baserate": {
+   "node": "J4",
+   "window_total": 10,
+   "window_ci": 4,
+   "window_substantive": 6,
+   "before_snapshot": 42,
+   "sha_probe": "23997a5573b4bffc951baf32aa5b083e0c402e57"
+  },
+  "garden-fcf": {
+   "node": "J5",
+   "window_total": 9,
+   "window_ci": 4,
+   "window_substantive": 5,
+   "before_snapshot": 45,
+   "sha_probe": "226e137f54856f45d8b18b08b0cf4d43e50519c0"
+  },
+  "garden-opt-baseline": {
+   "node": "K1",
+   "window_total": 9,
+   "window_ci": 3,
+   "window_substantive": 6,
+   "before_snapshot": 29,
+   "sha_probe": "ec2addc8962cb8f4e9d72f176a53af6712c5d3ff"
+  },
+  "garden-contamination": {
+   "node": "K2",
+   "window_total": 9,
+   "window_ci": 3,
+   "window_substantive": 6,
+   "before_snapshot": 31,
+   "sha_probe": "6ff8052202d31a423a0139bce3e731ac1d460ea8"
+  },
+  "garden-sim2real": {
+   "node": "K3",
+   "window_total": 17,
+   "window_ci": 3,
+   "window_substantive": 14,
+   "before_snapshot": 30,
+   "sha_probe": "4ca69246fa3f0b898f6d0e38519ff7d86c4422a1"
+  },
+  "garden-meta-audit": {
+   "node": "K4",
+   "window_total": 9,
+   "window_ci": 4,
+   "window_substantive": 5,
+   "before_snapshot": 34,
+   "sha_probe": "b765b468c5b28bbed577ca28a24cc6a5a3b33e9d"
+  },
+  "garden-pipeline": {
+   "node": "M1",
+   "window_total": 9,
+   "window_ci": 4,
+   "window_substantive": 5,
+   "before_snapshot": 13,
+   "sha_probe": "d40bef6375ed713b8364b05d703010df712b5d07"
+  },
+  "garden-cases": {
+   "node": "M2",
+   "window_total": 19,
+   "window_ci": 3,
+   "window_substantive": 16,
+   "before_snapshot": 12,
+   "sha_probe": "cb6b067be7231467a8bfcb0b0e201deabe1fab63"
+  },
+  "garden-xai-falsify": {
+   "node": "M3",
+   "window_total": 9,
+   "window_ci": 4,
+   "window_substantive": 5,
+   "before_snapshot": 12,
+   "sha_probe": "522a03519df559c1d0a755d2d71b23654aa4c9a1"
+  },
+  "garden-feasibility": {
+   "node": "N1",
+   "window_total": 28,
+   "window_ci": 4,
+   "window_substantive": 24,
+   "before_snapshot": 14,
+   "sha_probe": "deead9baa54abf332841db0c345f644f0c370206"
+  },
+  "garden-opendata-test": {
+   "node": "N2",
+   "window_total": 10,
+   "window_ci": 4,
+   "window_substantive": 6,
+   "before_snapshot": 14,
+   "sha_probe": "af0b4da52e1699bac42785301ae773f5c6ef7e01"
+  },
+  "garden-audit-live": {
+   "node": "N3",
+   "window_total": 18,
+   "window_ci": 4,
+   "window_substantive": 14,
+   "before_snapshot": 14,
+   "sha_probe": "a4fa970e8c9b912ecb8e4772c0ccc11372296343"
+  },
+  "garden-demo": {
+   "node": "P3",
+   "window_total": 12,
+   "window_ci": 4,
+   "window_substantive": 8,
+   "before_snapshot": 7,
+   "sha_probe": "6c34b47f5de040924a2785e6d9e6f32a59c72b52"
+  }
+ }
+}
